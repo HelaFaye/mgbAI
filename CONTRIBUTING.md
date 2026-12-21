@@ -5,7 +5,7 @@ In order to contribute to mGBA, there are a few things to be mindful of so as to
 
 Filing issues
 -------------
-New issues should be filed on the [mGBA GitHub Issues tracker](http://mgba.io/i/). When filing issues, please include the following information:
+When filing issues, please include the following information:
 
 * The build you are using. For recent builds, this is visible in the title bar. For example, `0.3-2134-4ec19aa`. On older builds, such as 0.2.1, this is not present, so please specify the version you downloaded or built. If present, this contains the version, branch name (if not `master`), a revision number and a truncated revision hash. For this example, it means that it's version 0.3, on `master`, commit number 2134 and revision hash `4ec19aa`. Additionally, `-dirty` will be appended if there are local changes that haven't been commited.
 * The operating system you're using, for example Windows 7 32-bit or Ubuntu 15.04 64-bit.
